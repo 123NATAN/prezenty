@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "prezenty",
+  "version": "1.0",
+  "name": "Zbieracz prezentow",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.prezenty.Prezenty"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
